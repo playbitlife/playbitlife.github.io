@@ -1,0 +1,37 @@
+# Play BitLife
+
+
+
+> Play BitLife (https://playbitlife.github.io/) is an unofficial fan website offering free, browser-based access to the text-based life simulator BitLife with no downloads, no ads, and full-screen support on school Chromebooks, desktops, and mobile devices.
+
+
+
+## Important Disclaimers
+
+- Play BitLife is an unofficial fan page and is not affiliated with, endorsed by, or connected to Candywriter, LLC (the creator of BitLife).
+
+- Game progress is stored locally in the user's browser and may reset if browser storage is cleared or incognito mode is used.
+
+
+
+## Site Pages
+
+- [Home & Game](https://playbitlife.github.io/): Play BitLife online in the browser, read how-to-play guides, explore life paths, review pro tips, and check Chromebook controls.
+
+- [How to Play](https://playbitlife.github.io/#how-to-play): Step-by-step instructions and an overview of Happiness, Health, Smarts, and Looks stats.
+
+- [Popular Life Paths](https://playbitlife.github.io/#paths): Overview of common playstyles including Billionaire CEO, Global Superstar, Model Citizen, and Chaos & Crime.
+
+- [FAQ](https://playbitlife.github.io/#faq): Answers to common questions about free access, Chromebooks, saving progress, and full-screen play.
+
+- [Privacy Policy](https://playbitlife.github.io/policy.html): Details on browser local storage, Google Analytics, and embedded content.
+
+- [Terms of Use](https://playbitlife.github.io/term.html): Terms of access, acceptable use, and unofficial fan site notice.
+
+- [DMCA Policy](https://playbitlife.github.io/dmca.html): Copyright notice and takedown contact procedure.
+
+
+
+## Contact
+
+- Email: waqas.pccp@gmail.com
