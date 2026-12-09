@@ -255,41 +255,19 @@ h2{font-size:clamp(24px,3.5vw,31px);line-height:1.15;margin:0;font-weight:700}
 h2 .dot{display:inline-block;width:14px;height:14px;border-radius:50%;border:2px solid var(--ink);margin-right:10px;vertical-align:middle}
 h3{font-size:21px;margin:24px 0 12px;font-weight:600}
 
-/* Image + Text Split Section */
-.split-grid{
+/* User's Split Section (#journey) */
+.card.split{
   display:grid;
-  grid-template-columns:1.15fr 0.85fr;
+  grid-template-columns:1fr 1.1fr;
   gap:28px;
   align-items:center;
 }
-.split-text p{margin:0 0 14px}
-.split-text p:last-of-type{margin-bottom:18px}
-.mini-highlights{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:10px;
-}
-.mini-pill{
-  background:var(--cream);
-  border:2px solid var(--ink);
-  border-radius:14px;
-  padding:10px 12px;
-  font-size:14.5px;
-  font-weight:600;
-  display:flex;
-  align-items:center;
-  gap:8px;
-}
-.split-media{
-  background:linear-gradient(145deg,#fff3e0 0%,#ffe0cc 100%);
-  border:2px solid var(--ink);
-  border-radius:20px;
-  padding:16px;
-  box-shadow:0 5px 0 var(--ink);
-  text-align:center;
-}
-.split-media svg{width:100%;height:auto;display:block;border-radius:12px}
-.media-caption{margin:10px 0 0;font-size:13.5px;color:var(--muted);font-weight:600}
+.card.split figure{margin:0;text-align:center}
+.card.split figure svg{width:100%;height:auto;display:block;border-radius:18px;border:2px solid var(--ink)}
+.card.split figcaption{margin-top:10px;font-size:14px;color:var(--muted);font-weight:600}
+.card.split p{margin:12px 0}
+.card.split ul{margin:14px 0 0;padding-left:20px;color:var(--muted)}
+.card.split li{margin-bottom:6px}
 
 /* Steps */
 .steps{list-style:none;padding:0;margin:0;counter-reset:s}
@@ -354,7 +332,7 @@ h3{font-size:21px;margin:24px 0 12px;font-weight:600}
 .guide-box ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px}
 .guide-box li{margin-bottom:6px}
 
-/* NEW Style for "Why play BitLife here?": Clean light cards with colored left accent strip */
+/* Style for "Why play BitLife here?": Clean light cards with colored left accent strip */
 .why{
   display:grid;
   grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
@@ -419,7 +397,7 @@ footer a{color:#fff;margin:0 8px;font-weight:600}
 footer p{margin:8px 0 0;opacity:.9}
 
 @media (max-width:820px){
-  .split-grid{grid-template-columns:1fr}
+  .card.split{grid-template-columns:1fr}
 }
 @media (max-width:600px){
   .card{padding:22px 18px}
@@ -428,7 +406,6 @@ footer p{margin:8px 0 0;opacity:.9}
   .brand{font-size:19px}
   .hero{padding-bottom:60px;border-radius:0 0 32px 32px}
   .game{border-width:3px;border-radius:24px}
-  .mini-highlights{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -465,54 +442,96 @@ footer p{margin:8px 0 0;opacity:.9}
 </div>
 
 <main class="wrap">
-  <!-- IMAGE + TEXT SECTION -->
-  <section class="card" id="overview">
-    <div class="split-grid">
-      <div class="split-text">
-        <h2><span class="dot" style="background:var(--red)"></span>Play BitLife Unblocked on Any Browser</h2>
-        <p><strong>BitLife</strong> is a text-based life simulator where every decision shapes your destiny. You start at age zero in a random city with unique stats, then navigate childhood, school, romance, careers, wealth, and unexpected random events one year at a time.</p>
-        <p><strong>Play BitLife</strong> (<code>playbitlife.github.io</code>) lets you launch the game directly on GitHub Pages with zero downloads, pop-ups, or app store restrictions — making it fast and reliable on school Chromebooks, library computers, and personal laptops.</p>
-        <div class="mini-highlights">
-          <div class="mini-pill">🎂 Age 0 to 100+ simulation</div>
-          <div class="mini-pill">🎓 Hundreds of careers &amp; majors</div>
-          <div class="mini-pill">❤️ Family, dating &amp; pets</div>
-          <div class="mini-pill">🏆 Ribbons &amp; life summaries</div>
-        </div>
-      </div>
-      <figure class="split-media" style="margin:0">
-        <svg viewBox="0 0 360 310" role="img" aria-label="Illustration of a BitLife character profile, stats bars, and Age Up button">
-          <rect x="8" y="8" width="344" height="294" rx="20" fill="#ffffff" stroke="#221510" stroke-width="3"/>
-          <rect x="8" y="8" width="344" height="52" rx="18" fill="#ef3e23"/>
-          <rect x="8" y="40" width="344" height="20" fill="#ef3e23"/>
-          <line x1="8" y1="60" x2="352" y2="60" stroke="#221510" stroke-width="3"/>
-          <circle cx="38" cy="34" r="14" fill="#ffd23f" stroke="#221510" stroke-width="2.5"/>
-          <text x="38" y="39" text-anchor="middle" font-size="15">😎</text>
-          <text x="62" y="32" fill="#ffffff" font-family="Fredoka, sans-serif" font-weight="700" font-size="15">Alex Rivera · Age 24</text>
-          <text x="62" y="48" fill="#ffe7d6" font-family="system-ui, sans-serif" font-size="11">Software Developer · $92,400</text>
-          <rect x="24" y="74" width="312" height="58" rx="12" fill="#fff8f0" stroke="#221510" stroke-width="2"/>
-          <text x="36" y="96" fill="#221510" font-family="Fredoka, sans-serif" font-weight="600" font-size="13">Age 24 — Big Decision!</text>
-          <text x="36" y="115" fill="#5e4e47" font-family="system-ui, sans-serif" font-size="12">Your startup received a buyout offer. Sell or keep?</text>
-          <text x="26" y="154" fill="#221510" font-family="Fredoka, sans-serif" font-weight="600" font-size="12">Happiness</text>
-          <rect x="106" y="143" width="228" height="13" rx="6.5" fill="#eadccf" stroke="#221510" stroke-width="2"/>
-          <rect x="108" y="145" width="192" height="9" rx="4.5" fill="#24b863"/>
 
-          <text x="26" y="177" fill="#221510" font-family="Fredoka, sans-serif" font-weight="600" font-size="12">Health</text>
-          <rect x="106" y="166" width="228" height="13" rx="6.5" fill="#eadccf" stroke="#221510" stroke-width="2"/>
-          <rect x="108" y="168" width="174" height="9" rx="4.5" fill="#ef3e23"/>
+<!-- IMAGE + TEXT SECTION -->
+  <section class="card split" id="journey">
+    <figure>
+      <svg viewBox="0 0 480 420" role="img" aria-labelledby="figTitle figDesc" xmlns="http://www.w3.org/2000/svg">
+        <title id="figTitle">A BitLife-style life simulator screen</title>
+        <desc id="figDesc">A phone showing a character avatar, four stat bars and an Age button, surrounded by floating choice bubbles for college, a job, love and legacy.</desc>
+        <defs>
+          <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffd9c9"/>
+            <stop offset="1" stop-color="#ffeecb"/>
+          </linearGradient>
+          <linearGradient id="btnGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ff5a3c"/>
+            <stop offset="1" stop-color="#e0331b"/>
+          </linearGradient>
+        </defs>
 
-          <text x="26" y="200" fill="#221510" font-family="Fredoka, sans-serif" font-weight="600" font-size="12">Smarts</text>
-          <rect x="106" y="189" width="228" height="13" rx="6.5" fill="#eadccf" stroke="#221510" stroke-width="2"/>
-          <rect x="108" y="191" width="208" height="9" rx="4.5" fill="#2b82f6"/>
+        <rect width="480" height="420" rx="28" fill="url(#bgGrad)"/>
 
-          <text x="26" y="223" fill="#221510" font-family="Fredoka, sans-serif" font-weight="600" font-size="12">Looks</text>
-          <rect x="106" y="212" width="228" height="13" rx="6.5" fill="#eadccf" stroke="#221510" stroke-width="2"/>
-          <rect x="108" y="214" width="150" height="9" rx="4.5" fill="#f45396"/>
+        <!-- decorative dots -->
+        <circle cx="64" cy="46" r="9" fill="#ff8a1f" opacity=".65"/>
+        <circle cx="416" cy="58" r="7" fill="#ffd23f"/>
+        <circle cx="52" cy="360" r="11" fill="#2f8cff" opacity=".35"/>
+        <circle cx="424" cy="372" r="8" fill="#ff5fa2" opacity=".55"/>
+        <circle cx="240" cy="396" r="6" fill="#8a5cf6" opacity=".35"/>
 
-          <rect x="122" y="242" width="116" height="44" rx="22" fill="#24b863" stroke="#221510" stroke-width="3"/>
-          <text x="180" y="269" text-anchor="middle" fill="#ffffff" font-family="Fredoka, sans-serif" font-weight="700" font-size="16">+ Age Up</text>
-        </svg>
-        <figcaption class="media-caption">Every tap of "+ Age" advances one year and unlocks new choices.</figcaption>
-      </figure>
+        <!-- phone body -->
+        <rect x="152" y="24" width="176" height="372" rx="32" fill="#fff" stroke="#2b1a13" stroke-width="6"/>
+        <rect x="166" y="44" width="148" height="332" rx="20" fill="#fff8f1"/>
+        <rect x="216" y="33" width="48" height="9" rx="4.5" fill="#2b1a13" opacity=".22"/>
+
+        <!-- avatar -->
+        <circle cx="240" cy="98" r="27" fill="#ffd23f"/>
+        <circle cx="231" cy="94" r="3.4" fill="#2b1a13"/>
+        <circle cx="249" cy="94" r="3.4" fill="#2b1a13"/>
+        <path d="M231 107 q9 8 18 0" stroke="#2b1a13" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+        <!-- name bar -->
+        <rect x="200" y="136" width="80" height="10" rx="5" fill="#e6d5c6"/>
+
+        <!-- stat bars -->
+        <rect x="180" y="162" width="120" height="11" rx="5.5" fill="#eadccf"/>
+        <rect x="180" y="162" width="96" height="11" rx="5.5" fill="#1fbf6b"/>
+        <rect x="180" y="188" width="120" height="11" rx="5.5" fill="#eadccf"/>
+        <rect x="180" y="188" width="70" height="11" rx="5.5" fill="#ef3e23"/>
+        <rect x="180" y="214" width="120" height="11" rx="5.5" fill="#eadccf"/>
+        <rect x="180" y="214" width="84" height="11" rx="5.5" fill="#2f8cff"/>
+
+        <!-- age button -->
+        <rect x="188" y="248" width="104" height="38" rx="19" fill="url(#btnGrad)"/>
+        <text x="240" y="273" text-anchor="middle" font-family="Fredoka, system-ui, sans-serif" font-size="16" font-weight="700" fill="#fff">AGE</text>
+
+        <!-- event cards -->
+        <rect x="178" y="300" width="124" height="30" rx="10" fill="#fff" stroke="#eadccf" stroke-width="2"/>
+        <rect x="190" y="311" width="74" height="8" rx="4" fill="#e6d5c6"/>
+        <rect x="178" y="338" width="124" height="30" rx="10" fill="#fff" stroke="#eadccf" stroke-width="2"/>
+        <rect x="190" y="349" width="58" height="8" rx="4" fill="#e6d5c6"/>
+
+        <!-- floating chips -->
+        <g>
+          <rect x="20" y="80" width="112" height="38" rx="19" fill="#fff" stroke="#ffd9c9" stroke-width="2"/>
+          <text x="76" y="104" text-anchor="middle" font-family="Fredoka, system-ui, sans-serif" font-size="14" font-weight="600" fill="#2b1a13">🎓 College</text>
+        </g>
+        <g>
+          <rect x="348" y="140" width="112" height="38" rx="19" fill="#1fbf6b"/>
+          <text x="404" y="164" text-anchor="middle" font-family="Fredoka, system-ui, sans-serif" font-size="14" font-weight="600" fill="#fff">💼 Job</text>
+        </g>
+        <g>
+          <rect x="20" y="240" width="112" height="38" rx="19" fill="#ff5fa2"/>
+          <text x="76" y="264" text-anchor="middle" font-family="Fredoka, system-ui, sans-serif" font-size="14" font-weight="600" fill="#fff">❤️ Love</text>
+        </g>
+        <g>
+          <rect x="348" y="300" width="112" height="38" rx="19" fill="#8a5cf6"/>
+          <text x="404" y="324" text-anchor="middle" font-family="Fredoka, system-ui, sans-serif" font-size="14" font-weight="600" fill="#fff">🏆 Legacy</text>
+        </g>
+      </svg>
+      <figcaption>One life, dozens of choices — every run plays out differently.</figcaption>
+    </figure>
+
+    <div>
+      <h2><span class="dot" style="background:var(--pink)"></span>Every life tells a story</h2>
+      <p>BitLife isn't about winning. It's about the small decisions that stack up over decades and quietly decide who you turn into. One year you're picking a school club, ten years later you're choosing between a safe salary and a risky dream.</p>
+      <p>Because each run is short and self-contained, it's the perfect browser game to pick up for five minutes and put down again.</p>
+      <ul>
+        <li>Random birth: country, family, looks, smarts and health</li>
+        <li>Yearly events with real consequences</li>
+        <li>Careers, property, pets, partners and kids</li>
+        <li>Death, a life summary, and a fresh start</li>
+      </ul>
     </div>
   </section>
 
