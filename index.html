@@ -51,20 +51,26 @@
       "inLanguage": "en"
     },
     {
-      "@type": "VideoGame",
+      "@type": ["VideoGame", "WebApplication"],
       "@id": "https://playbitlife.github.io/#game",
       "name": "BitLife",
-      "alternateName": ["BitLife Unblocked", "Play BitLife Online"],
+      "alternateName": ["BitLife Unblocked", "Play BitLife Online", "BitLife Browser Game"],
       "url": "https://playbitlife.github.io/",
       "image": "https://playbitlife.github.io/og-image.jpg",
       "description": "BitLife is a text-based life simulator: you are born, grow up and make choices about school, careers, relationships and risks, one year at a time.",
-      "genre": ["Life simulation", "Simulation", "Text-based"],
+      "genre": ["Life simulation", "Simulation", "Text-based", "Browser game"],
       "gamePlatform": ["Web browser", "Chromebook", "PC", "Mobile"],
-      "applicationCategory": "Game",
+      "applicationCategory": "GameApplication",
       "operatingSystem": "Any",
       "playMode": "SinglePlayer",
-      "author": {"@type": "Organization", "name": "Candywriter"},
-      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+      "isAccessibleForFree": true,
+      "inLanguage": "en",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      }
     },
     {
       "@type": "FAQPage",
@@ -81,7 +87,7 @@
         {"@type": "Question", "name": "How do I play BitLife in full screen?",
          "acceptedAnswer": {"@type": "Answer", "text": "Press Play, then use the Full screen button under the game. Press Esc (or the close button on mobile) to exit."}},
         {"@type": "Question", "name": "Is this the official BitLife website?",
-         "acceptedAnswer": {"@type": "Answer", "text": "No. This is an unofficial fan page for playing BitLife in a browser. BitLife is made by Candywriter, LLC."}}
+         "acceptedAnswer": {"@type": "Answer", "text": "No. Play BitLife is an independent browser version and fan site, not affiliated with or endorsed by Candywriter, LLC."}}
       ]
     }
   ]
